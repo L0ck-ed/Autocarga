@@ -1,8 +1,10 @@
+/* Estilos generales de la página */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     color: #222;
 
+    /* Imagen de fondo ubicada dentro de la carpeta img/ */
     background-image: url("img/Hyrule_BG.jpg");
     background-size: cover;
     background-position: center;
@@ -10,12 +12,14 @@ body {
     background-attachment: fixed;
 }
 
+/* Contenedor principal del contenido */
 .contenedor {
     width: 80%;
     max-width: 900px;
     margin: 50px auto;
 }
 
+/* Título principal */
 h1 {
     text-align: center;
     color: white;
@@ -23,6 +27,7 @@ h1 {
     text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
 }
 
+/* Diseño general para cada tarjeta */
 .tarjeta {
     background: rgba(255, 255, 255, 0.88);
     padding: 20px;
@@ -33,17 +38,20 @@ h1 {
     backdrop-filter: blur(4px);
 }
 
+/* Título dentro de cada tarjeta */
 .tarjeta h2 {
     margin-top: 0;
     color: #333;
 }
 
+/* Tarjeta de Persona organizada en fila */
 .persona-card {
     display: flex;
     align-items: center;
     gap: 20px;
 }
 
+/* Imagen usada como foto personal */
 .foto-persona {
     width: 120px;
     height: 120px;
