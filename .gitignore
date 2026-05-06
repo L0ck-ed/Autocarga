@@ -1,0 +1,14 @@
+# Dependencias de Composer
+/vendor/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuraciones de editores
+.vscode/
+.idea/
